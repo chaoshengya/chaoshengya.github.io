@@ -1,0 +1,8 @@
+title: chaoshengya 的博客
+author: chaoshengya
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://chaoshengya.github.io
+permalink: posts/:title/
+theme: 3-hexo
+syntax_highlighter: ''
