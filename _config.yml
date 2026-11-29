@@ -4,5 +4,7 @@ language: zh-CN
 timezone: Asia/Shanghai
 url: https://chaoshengya.github.io
 permalink: posts/:title/
-theme: 3-hexo
+theme: stellar
 syntax_highlighter: ''
+
+avatar: https://github.com/chaoshengya.png

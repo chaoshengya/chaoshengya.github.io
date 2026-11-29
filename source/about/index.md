@@ -1,6 +1,5 @@
 ---
 title: 关于
-layout: post
+menu_id: about
 ---
 这里是 chaoshengya 的个人博客。
-
