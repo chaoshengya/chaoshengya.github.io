@@ -6,3 +6,6 @@ menubar:
     - id: about
       title: 关于
       url: /about/
+    - id: interview
+      title: 面试资料
+      url: /interview-notes/
